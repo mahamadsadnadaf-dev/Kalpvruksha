@@ -1,0 +1,10 @@
+db_connection.php
+uploads/
+Database/
+images/batch_thumbnails/
+images/profile_photo/
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
